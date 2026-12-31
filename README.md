@@ -70,3 +70,5 @@ The first run downloads the CLIP model.
 
 \- This is a student prototype, not a substitute for expert advice.
 
+\-Discord-style interface with scan history for the current session
+
